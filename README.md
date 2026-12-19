@@ -6,13 +6,13 @@ I'm a Computer Engineering graduate with hands-on experience in backend developm
 
 Currently, I'm working as a Desktop Software Developer Intern at NDM Software, focusing on Java and JavaFX development.
 
-## 🔭 What I Build
+## What I Build
 
 - **Backend Development:** RESTful APIs, authentication, database-driven applications, and layered architecture.
 - **AI & Computer Vision:** Deep learning, image classification, semantic segmentation, and real-time computer vision systems.
 - **Software Engineering:** Object-oriented programming, SOLID principles, software testing, and maintainable software solutions.
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### ProjectHub API
 
@@ -42,7 +42,7 @@ A real-time ergonomic risk assessment system developed as a Samsung Innovation C
 - Developed an interactive Streamlit application for model predictions and risk visualization.
 - **Technologies:** Python, OpenCV, MediaPipe Pose, Scikit-learn, Random Forest, Streamlit.
 
-## 💼 Experience
+## Experience
 
 **Desktop Software Developer Intern — NDM Software**  
 *November 2026 – Present*
@@ -59,7 +59,7 @@ A real-time ergonomic risk assessment system developed as a Samsung Innovation C
 - Performed API testing using Postman.
 - Collaborated in Agile development workflows using GitLab and Jira.
 
-## 🎓 Programs & Achievements
+## Programs & Achievements
 
 - **Turkcell Future Technology Leaders (2025) — Finalist:** Selected among 15 finalists out of 409 projects for a digital twin platform integrating IoT, 5G/6G technologies, and Quantum Neural Networks.
 
@@ -75,7 +75,7 @@ A real-time ergonomic risk assessment system developed as a Samsung Innovation C
 
 - **LEVEL UP AI – ROKETSAN (2026):** Selected to participate in a three-day technical workshop focused on artificial intelligence.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Programming Languages:**  
 Java, Python, SQL, JavaScript, C#
@@ -98,18 +98,18 @@ OOP, SOLID, Layered Architecture, Data Structures and Algorithms, SDLC
 **Data Science:**  
 Pandas, NumPy, Data Preprocessing, Feature Engineering, Model Evaluation
 
-## 🎓 Education
+## Education
 
 **B.Sc. in Computer Engineering**  
 Fırat University, Faculty of Engineering  
 October 2021 – July 2025 | Elazığ, Türkiye
 
-## 🌐 Languages
+## Languages
 
 - Turkish — Native
 - English — B1 (Intermediate)
 
-## 📫 Connect with Me
+## Connect with Me
 
 - **LinkedIn:** [Ebrar Türüdü](https://www.linkedin.com/in/ebrarturudu/)
 - **GitHub:** [@ebrarturudu](https://github.com/ebrarturudu)

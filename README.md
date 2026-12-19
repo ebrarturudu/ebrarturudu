@@ -1,6 +1,6 @@
 # Hi, I'm Ebrar Türüdü 👋
 
-**Computer Engineer | Java Backend Developer | AI & Computer Vision Enthusiast**
+**Computer Engineer | Java Backend Developer | AI & Computer Vision**
 
 I'm a Computer Engineering graduate with hands-on experience in backend development, software engineering, and artificial intelligence. I enjoy building Java-based applications, developing RESTful APIs, and exploring machine learning and computer vision solutions.
 
